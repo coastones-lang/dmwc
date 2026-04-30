@@ -38,3 +38,4 @@ git push -u origin main
 
 项目使用相对资源路径配置，适合部署到 GitHub Pages 的子路径下。
 
+# dmwc
